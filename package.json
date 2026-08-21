@@ -1,0 +1,25 @@
+{
+  "name": "ponte-reference",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Sanitised reference implementation of Ponte's clinical pre-consultation summary pipeline (synthetic data, mock models).",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "clinical-ai",
+    "healthcare",
+    "llm",
+    "translation",
+    "back-translation",
+    "reference"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
